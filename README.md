@@ -1,6 +1,6 @@
 # Qampi plugins
 
-Run LinkedIn outreach from your coding agent with [Qampi](https://qampi.com).
+Run LinkedIn outreach from your coding agent with [Qampi MCP](https://qampi.com/mcp).
 Find prospects, add them as leads, start a campaign and see who replied,
 without leaving Claude Code or Codex.
 
@@ -43,11 +43,23 @@ args = ["-y", "@qampi/mcp-server"]
 env = { QAMPI_MODE = "full" }
 ```
 
+## Find your first prospects in read-only mode
+
+**Can I find LinkedIn prospects with Claude Code without sending messages?**
+Yes. After [setting up Qampi MCP](https://qampi.com/mcp) and connecting LinkedIn,
+try this in read-only mode:
+
+> Use `qampi_search_people` to find up to three US founders at B2B software
+> companies. Show their profile links and draft one opener here. Don’t save
+> leads or send anything.
+
+One people search uses one search from your monthly allowance.
+
 ## Modes
 
 | Mode | What the agent can do |
 |---|---|
-| `read-only` (default) | Look at your account, leads, campaigns and results. Nothing that changes anything is even visible to the agent. |
+| `read-only` (default) | Search for LinkedIn prospects and review your account, leads, campaigns and results. The plugin doesn’t expose tools for saving leads or sending messages in this mode. |
 | `full` | Also add leads, create campaigns, find emails and, after you say yes, launch campaigns. |
 
 Launching a campaign contacts real people and can't be undone, so the agent
