@@ -1,12 +1,12 @@
 {
   "name": "qampi",
-  "version": "0.1.2",
+  "version": "0.4.0",
   "description": "LinkedIn outreach from Claude Code: find prospects, add leads, run Qampi campaigns and read results.",
   "author": {
     "name": "Qampi",
     "url": "https://qampi.com"
   },
-  "homepage": "https://qampi.com",
+  "homepage": "https://qampi.com/mcp",
   "repository": "https://github.com/ShivaSingh9927/qampi-plugins",
   "license": "MIT",
   "keywords": ["linkedin", "outreach", "sales", "lead-generation", "mcp"],
