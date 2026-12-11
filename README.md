@@ -55,6 +55,8 @@ try this in read-only mode:
 
 One people search uses one search from your monthly allowance.
 
+[Watch the 56-second Claude Code walkthrough](https://qampi.com/blog/connect-linkedin-to-codex-or-claude-code) to see the shortlist, why one prospect fits, and how to draft an opener without sending it.
+
 ## Modes
 
 | Mode | What the agent can do |
