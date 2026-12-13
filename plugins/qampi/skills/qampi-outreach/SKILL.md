@@ -1,6 +1,6 @@
 ---
 name: qampi-outreach
-description: Use when the user wants to find LinkedIn prospects, add leads to Qampi, build or launch a Qampi campaign, or check how a campaign is doing (who connected, who replied).
+description: Use when the user wants a Qampi briefing, to see or answer replies, find LinkedIn prospects, add leads, build, launch, pause or check a Qampi campaign, find work emails, or draft and schedule LinkedIn posts through Qampi.
 ---
 
 # LinkedIn outreach with Qampi
@@ -54,9 +54,33 @@ Qampi still enforces its own daily limits and pacing after launch, so a launch
 spreads over days. Tell the user that, so they don't expect everything to
 happen at once.
 
-## 5. Report results
+To stop outreach, use `qampi_pause_campaign`. `qampi_resume_campaign` restarts
+contact with real people, so it needs the same explicit yes and `confirm: true`.
 
-Use `qampi_get_campaign` and `qampi_campaign_leads` to report progress. Lead
-with what the user cares about: who accepted, who replied, and anything that
-failed or is stuck. Replies belong to the user to answer; don't draft or send a
-reply unless they ask.
+## 5. Report results and replies
+
+- For "what's going on" questions, start with `qampi_briefing`: it lists
+  replies waiting (interested ones first), people who went quiet and
+  follow-ups worth sending.
+- `qampi_list_replies` lists who replied and what they seem to want.
+- `qampi_campaign_stats`, `qampi_get_campaign` and `qampi_campaign_leads`
+  report progress. Lead with what the user cares about: who accepted, who
+  replied, and anything that failed or is stuck.
+
+Replies belong to the user. `qampi_draft_reply` only writes a draft and never
+sends it; use it when the user asks for help answering, and show them the draft.
+
+## 6. Find emails
+
+`qampi_find_emails` looks up verified work emails for leads and spends the
+user's email credits (only when an email is found). Say roughly how many leads
+you will look up before starting, then check progress with
+`qampi_find_emails_status`.
+
+## 7. LinkedIn posts
+
+Posts go out publicly under the user's name or their company page. Use
+`qampi_posting_status` to check that posting is connected, and
+`qampi_list_pages` to see which pages they can post as. Create posts as drafts
+first and show the final text and who it posts as. Schedule or publish only
+after a clear yes, passing `confirm: true`.

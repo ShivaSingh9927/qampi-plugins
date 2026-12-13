@@ -1,7 +1,8 @@
 {
   "name": "qampi",
-  "version": "0.4.0",
-  "description": "LinkedIn outreach from Claude Code: find prospects, add leads, run Qampi campaigns and read results.",
+  "displayName": "Qampi",
+  "version": "0.4.1",
+  "description": "LinkedIn and email outreach from Claude: daily briefing, replies, prospect search, leads, campaigns, email finding and LinkedIn posts in your Qampi account.",
   "author": {
     "name": "Qampi",
     "url": "https://qampi.com"
@@ -9,7 +10,13 @@
   "homepage": "https://qampi.com/mcp",
   "repository": "https://github.com/ShivaSingh9927/qampi-plugins",
   "license": "MIT",
-  "keywords": ["linkedin", "outreach", "sales", "lead-generation", "mcp"],
+  "keywords": [
+    "linkedin",
+    "outreach",
+    "sales",
+    "lead-generation",
+    "mcp"
+  ],
   "userConfig": {
     "api_key": {
       "type": "string",
@@ -21,8 +28,14 @@
     "mode": {
       "type": "string",
       "title": "Mode",
-      "description": "read-only (recommended to start): Claude can only look. full: Claude can also add leads, create campaigns and, with your go-ahead, launch them.",
+      "description": "read-only (recommended to start): Claude can only look. full: Claude can also add leads, create campaigns, find emails and draft posts, and launch or publish only after your go-ahead.",
       "default": "read-only"
     }
+  },
+  "network": {
+    "hosts": [
+      "api.qampi.com",
+      "registry.npmjs.org"
+    ]
   }
 }
