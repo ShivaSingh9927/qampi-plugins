@@ -53,7 +53,14 @@ try this in read-only mode:
 > companies. Show their profile links and draft one opener here. Don’t save
 > leads or send anything.
 
-One people search uses one search from your monthly allowance.
+LinkedIn prospect searches use your monthly search allowance, which depends
+on the connected LinkedIn account. A search can use more than one page request.
+Run `qampi_status` to check your remaining allowance.
+
+**Can I use Qampi MCP on the Free plan?** Yes. Qampi Free has no time limit
+and includes API and MCP access; usage limits still apply. See the
+[Qampi pricing and plan comparison](https://qampi.com/pricing) for current
+monthly and yearly prices in USD and INR, and included plan allowances.
 
 [Watch the 56-second Claude Code walkthrough](https://qampi.com/blog/connect-linkedin-to-codex-or-claude-code) to see the shortlist, why one prospect fits, and how to draft an opener without sending it.
 
