@@ -21,9 +21,8 @@ your system's secure credential store. You can also pick the mode there.
 
 ```bash
 codex plugin marketplace add ShivaSingh9927/qampi-plugins
+codex plugin add qampi@qampi
 ```
-
-Then install **Qampi** from the plugin directory in Codex.
 
 Codex plugins can't ask for a key yet, so save it once in a file:
 
